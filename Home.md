@@ -1,0 +1,10 @@
+Welcome to the PyNMR wiki!
+
+Here are a few hints on the way I program this plugin.
+
+#Python:
+Since this is plugin of a python based software, the use of a python script is kind of mandatory. The other mandatory thing is the python version : 2.7.X, there is nothing I can do about that. I wish the developers of Pymol switch to python 3.X
+I started this program as a simple python script, and while discovering python programming I extended the capacity and usability of the plugin and hopefully its quality of programming. Since I have been working for several years one this pet project, their might be some unequal quality of programing.
+
+#Philosophy
+I have been influenced by objective-c programming, so, I am trying to apply MVC pattern wherever it makes sens.
